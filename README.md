@@ -67,6 +67,12 @@ Each channel has an RX and a TX LED.
 | Both blinking together | Identify requested by the host |
 | Sweep at power-up | LED self-test |
 
+<p align="center">
+  <img src="https://github.com/ale-giustina/CAN-serializer/raw/master/media/can-serializer-demo.gif" width="600" alt="CAN Serializer board with its activity LEDs flashing">
+  <br>
+  <em>Activity LEDs flashing as CAN frames pass through the board</em>
+</p>
+
 ## Code map
 
 Application code lives in `Core/Src/serializer/` and `Core/Inc/serializer/`. Everything
